@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
+Information Technology student and former Master HVACR Mechanic bringing years of high-pressure systems diagnostics and root-cause troubleshooting to the tech industry. Combining hands-on analytical problem-solving with current coursework in Networking, Computer & Security Essentials, Operating Systems to support reliable IT infrastructure and end-user operations.
 
 ---
 
