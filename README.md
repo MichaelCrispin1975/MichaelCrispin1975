@@ -35,7 +35,7 @@ Information Technology student and former Master HVACR Mechanic bringing years o
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
-| Configure Printers and External Devices | — | ✅ Complete | — |
+| Configure Printers and External Devices |create a local printer, share it to a network, and then create and share a printer to a domain.   | ✅ Complete | — |
 | CompTIA Tech+: Operating Systems Mastery | — | ✅ Complete | — |
 | Perform a Clean Installation of Windows 10 | — | ✅ Complete | — |
 | Perform Network Troubleshooting | — | ✅ Complete | — |
